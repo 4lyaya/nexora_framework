@@ -1,0 +1,14 @@
+{
+    "name": "nexero/nexora",
+    "description": "Nexora - Lightweight PHP Full Stack Framework",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Nexora\\": "system/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "symfony/console": "^7.0"
+    }
+}
